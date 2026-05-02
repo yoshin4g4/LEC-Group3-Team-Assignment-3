@@ -1,0 +1,6 @@
+out/
+.DS_Store
+.claude/
+*.class
+generate_report.py
+*.docx
